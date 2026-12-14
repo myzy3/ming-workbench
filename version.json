@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "apkUrl": "https://myzy3.github.io/ming-workbench/ming-workbench-v1.5.0.apk",
-  "note": "界面重构：两级导航 + 作品/拆片/学习/复盘多层详情",
+  "version": "1.7.2",
+  "apkUrl": "https://myzy3.github.io/ming-workbench/ming-workbench-v1.7.2.apk",
+  "note": "学习卡20课+今日一屏+每日抽题+金句奖励；修复返回键闪退/打卡状态泄漏/钩子文案/连击断签宽限",
   "force": false
 }
